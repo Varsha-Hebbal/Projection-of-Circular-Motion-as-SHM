@@ -1,4 +1,4 @@
-###Projection of Circular Motion as Simple Harmonic Motion (SHM)
+### Projection of Circular Motion as Simple Harmonic Motion (SHM)
 
 ## Project Overview
 This project uses MATLAB to investigate the relationship between uniform circular motion and SHM. It models circular motion parametrically and demonstrates how its projections along the X and Y axes correspond to independent simple harmonic oscillations.
